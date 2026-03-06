@@ -10,7 +10,5 @@ package com.mycompany.gradesystemstudent;
  */
 public class Gradesystemstudent {
 
-    public static void main(String[] args) {
-        System.out.println("Hello World!");
-    }
+  
 }
