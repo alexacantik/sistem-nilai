@@ -13,7 +13,7 @@ import java.util.Scanner;
 
 public class studentGradeSystem {
 
-    public static void studentGradeSystem(String[] args) {
+    public static void main(String[] args) {
 
         Scanner input = new Scanner(System.in);
 
